@@ -1,5 +1,7 @@
 # HomeLabNotes
 Notes of mine while doing various HomeLab projects
+### Project List:
+* [Jellyfin Media Server](#jellyfin-media-server-setup)
 
 
 ## JellyFin Media Server Setup (10/27/26 - 12/3/26)
@@ -18,11 +20,15 @@ This was a project started simultaneously with two other people in order to get 
 ### Key Takeaways
 * Setting up a Virtual Machine (Kali) was relatively easy and had no issues creating the initial directories needed for the Jellyfin server
 * Docker Compose commands require `sudo`
-* 
+* Need to log more frequently in this README journal when issues arise so that I can screenshot and catalog them
+* Creating a Jellyfin Media Server was a good starting project as it does not require a lot of steps and has lot's of room to expand upon
 
 ### Challenges
+* I experienced the most issues when it came to configuring the Docker Compose to work with Jellyfin
+* When the tutorial would skip "in-between" steps, due to my inexperience these skips would prove difficult to figure out how to progress past
+  * I resolved these issues by consulting a mix of the internet and AI and then would document in the Discord server's dictionary what command was used
 
 [Screenshot of Jellyfin]
 
 ### Future Plans
-For this project, I barely scratched the surface of Docker and what is does exactly as I was more focused on figuring out the Linux commands the tutorial required so redoing this project at a later date when I've gotten comfortable with Linux will be beneficial so that I can focus more on the Docker aspects of this project.
+For this project, I barely scratched the surface of Docker and what it does exactly as I was more focused on figuring out the Linux commands the tutorial required. Redoing this project at a later date when I've gotten comfortable with Linux will be beneficial so that I can focus more on the Docker aspects and see how much I've improved since starting the first time.
