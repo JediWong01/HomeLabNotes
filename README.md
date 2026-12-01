@@ -2,6 +2,7 @@
 Notes of mine while doing various HomeLab projects
 ### Project List:
 * [Jellyfin Media Server](#jellyfin-media-server-setup)
+* [Test Project](#test-project)
 
 
 ## JellyFin Media Server Setup (10/27/26 - 12/3/26)
@@ -32,3 +33,6 @@ This was a project started simultaneously with two other people in order to get 
 
 ### Future Plans
 For this project, I barely scratched the surface of Docker and what it does exactly as I was more focused on figuring out the Linux commands the tutorial required. Redoing this project at a later date when I've gotten comfortable with Linux will be beneficial so that I can focus more on the Docker aspects and see how much I've improved since starting the first time.
+
+
+## Test Project
