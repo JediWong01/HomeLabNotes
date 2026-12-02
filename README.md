@@ -22,12 +22,16 @@ This was a project started simultaneously with two other people in order to get 
 * Setting up a Virtual Machine (Kali) was relatively easy and had no issues creating the initial directories needed for the Jellyfin server
 * Docker Compose commands require `sudo`
 * Need to log more frequently in this README journal when issues arise so that I can screenshot and catalog them
-* Creating a Jellyfin Media Server was a good starting project as it does not require a lot of steps and has lot's of room to expand upon
+* Creating a Jellyfin Media Server was a good starting project as it does not require a lot of steps to get up and running and it has lots of room to expand upon
 
 ### Challenges
+* Getting used to Linux commands was challenging as I was required to look up almost every command needed when setting up the Media Server
 * I experienced the most issues when it came to configuring the Docker Compose to work with Jellyfin
 * When the tutorial would skip "in-between" steps, due to my inexperience these skips would prove difficult to figure out how to progress past
   * I resolved these issues by consulting a mix of the internet and AI and then would document in the Discord server's dictionary what command was used
+* Adding videos onto the Jellyfin server was confusing as I'm currently not used to adding content via filepaths (instead of copying and pasting through Windows Explorer)
+![How I resolved adding content via filepath provided through AI](<img width="2000" height="510" alt="image" src="https://github.com/user-attachments/assets/a21e02da-4fab-4243-bc9d-8c782e6afe50" />)
+
 
 [Screenshot of Jellyfin]
 
