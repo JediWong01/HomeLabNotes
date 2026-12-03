@@ -30,8 +30,6 @@ This was a project started simultaneously with two other people in order to get 
 * When the tutorial would skip "in-between" steps, due to my inexperience these skips would prove difficult to figure out how to progress past
   * I resolved these issues by consulting a mix of the internet and AI and then would document in the Discord server's dictionary what command was used
 * Adding videos onto the Jellyfin server was confusing as I'm currently not used to adding content via filepaths (instead of copying and pasting through Windows Explorer)
-![How I resolved adding content via filepath provided through AI](<img width="2000" height="510" alt="image" src="https://github.com/user-attachments/assets/a21e02da-4fab-4243-bc9d-8c782e6afe50" />)
-
 
 [Screenshot of Jellyfin]
 
