@@ -31,8 +31,6 @@ This was a project started simultaneously with two other people in order to get 
   * I resolved these issues by consulting a mix of the internet and AI and then would document in the Discord server's dictionary what command was used
 * Adding videos onto the Jellyfin server was confusing as I'm currently not used to adding content via filepaths (instead of copying and pasting through Windows Explorer)
 
-[Screenshot of Jellyfin]
-
 ### Future Plans
 For this project, I barely scratched the surface of Docker and what it does exactly as I was more focused on figuring out the Linux commands the tutorial required. Redoing this project at a later date when I've gotten comfortable with Linux will be beneficial so that I can focus more on the Docker aspects and see how much I've improved since starting the first time.
 
